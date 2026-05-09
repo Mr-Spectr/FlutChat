@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020924606348",
+    "project_id": "had-chat-8d1ce",
+    "storage_bucket": "had-chat-8d1ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020924606348:android:7b45fcfae739357f9888a9",
+        "android_client_info": {
+          "package_name": "com.example.had_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfoeub3Fq0YDuR_c1iLzEHMNkZgdhIa6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
